@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/SnuuDev/device_music_library/main/docs/head_banner.png" alt="device_music_library" width="100%">
+<img src="https://raw.githubusercontent.com/SnuuDev/device_music_library/main/doc/head_banner.png" alt="device_music_library" width="100%">
 
 # device_music_library
 
